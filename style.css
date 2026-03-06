@@ -619,6 +619,194 @@ body {
     color: #777;
 }
 
+/* === 下層ページ共通 === */
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.page-content {
+    padding: 40px 20px;
+}
+
+.page-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-date {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.page-body {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    line-height: 1.8;
+}
+
+.page-body h3 {
+    font-size: 1.1rem;
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #667eea;
+    color: #333;
+}
+
+.page-body h3:first-child {
+    margin-top: 0;
+}
+
+.page-body p {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.page-body ul {
+    margin: 8px 0 16px 20px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.page-body li {
+    margin-bottom: 8px;
+}
+
+.page-body a {
+    color: #667eea;
+}
+
+.footer-nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.82rem;
+}
+
+.footer-nav a:hover {
+    color: #fff;
+}
+
+/* === お問い合わせフォーム === */
+.contact-form {
+    margin-top: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* === ブログ記事ページ === */
+.blog-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.blog-hero h2 {
+    font-size: 1.5rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.blog-meta {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.blog-cta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    color: #fff;
+    margin: 30px 0;
+}
+
+.blog-cta h3 {
+    border: none !important;
+    color: #fff !important;
+    margin: 0 0 8px !important;
+}
+
+.blog-cta p {
+    color: rgba(255,255,255,0.9) !important;
+    margin-bottom: 16px !important;
+}
+
+.blog-cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #667eea;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.blog-cta-btn:hover {
+    transform: translateY(-2px);
+}
+
 /* === レスポンシブ === */
 @media (max-width: 600px) {
     .logo {

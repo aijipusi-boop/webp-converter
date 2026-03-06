@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WordPressでWebP画像を導入する方法を徹底解説。プラグインを使う方法から、手動変換して直接アップロードする方法、.htaccessの設定まで、初心者にも分かりやすく紹介します。">
+    <title>WordPressでWebPを使う方法｜プラグインなしでも対応できる！ | WebP変換ツール</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="/" class="logo-link">
+                <h1 class="logo">
+                    <span class="logo-icon">&#9881;</span>
+                    WebP変換ツール
+                </h1>
+            </a>
+        </div>
+    </header>
+
+    <div class="blog-hero">
+        <div class="container">
+            <h2>WordPressでWebPを使う方法｜プラグインなしでも対応できる！</h2>
+            <p class="blog-meta">更新日: 2026年3月6日</p>
+        </div>
+    </div>
+
+    <main class="container page-content">
+        <div class="page-body">
+
+            <p>WordPressで運営しているサイトの表示速度を改善したいと考えている方は多いのではないでしょうか。ページの読み込み時間に最も大きな影響を与える要素のひとつが「画像」です。従来のJPEGやPNGに代わる次世代フォーマットとして注目されているWebPを導入すれば、画質を維持しながらファイルサイズを大幅に削減でき、結果としてサイト全体の高速化につながります。</p>
+
+            <p>この記事では、WordPressでWebP画像を使うための具体的な方法を、プラグインを利用する場合と使わない場合の両方に分けて詳しく解説します。</p>
+
+            <h3>なぜWordPressでWebPを使うべきなのか</h3>
+
+            <p>WebPはGoogleが開発した画像フォーマットで、JPEGと比較して約25〜35%、PNGと比較して最大で約80%ものファイルサイズ削減が可能とされています。WordPressサイトでは、アイキャッチ画像や記事内の挿入画像など多くの画像を使用するため、これらをWebPに変換するだけで大きな効果が期待できます。</p>
+
+            <p>Googleが提唱するCore Web Vitalsにおいても、LCP（Largest Contentful Paint）の改善にはメインビジュアルの軽量化が不可欠です。検索順位への影響を考えると、WebPへの対応は今やSEO施策のひとつとして捉えるべきでしょう。</p>
+
+            <p>また、2026年現在、主要なブラウザのほぼすべてがWebPに対応しており、互換性の面で心配する必要はほとんどありません。Chrome、Firefox、Safari、Edgeといった主要ブラウザで問題なく表示されます。</p>
+
+            <h3>方法1: プラグインを使って自動変換する</h3>
+
+            <p>最も手軽な方法は、WordPress用の画像最適化プラグインを導入することです。代表的なプラグインとして以下のものがあります。</p>
+
+            <ul>
+                <li><strong>EWWW Image Optimizer</strong> -- 既存の画像も含めて一括でWebPに変換できる定番プラグインです。サーバー側で変換処理を行うため、手間がかかりません。無料版でも基本的なWebP変換機能が利用できます。</li>
+                <li><strong>ShortPixel Image Optimizer</strong> -- 高い圧縮率が特徴で、WebP変換にも対応しています。月ごとの無料枠があり、小規模サイトであれば無料の範囲内で運用可能です。</li>
+                <li><strong>Imagify</strong> -- WordPressテーマ「Flavor」の開発元が提供するプラグインで、直感的な操作が魅力です。WebP変換機能も備えており、初心者でも扱いやすい設計になっています。</li>
+            </ul>
+
+            <p>これらのプラグインを使う場合、画像をアップロードするだけで自動的にWebPへの変換が行われるため、技術的な知識がなくても導入できるのがメリットです。ただし、プラグインを増やすとサイトが重くなる可能性がある点には注意が必要です。</p>
+
+            <h3>方法2: 手動でWebP変換してからアップロードする</h3>
+
+            <p>プラグインをなるべく使いたくないという方には、事前にWebP形式に変換した画像をWordPressにアップロードする方法をおすすめします。この方法であれば、プラグインによるサーバー負荷を気にする必要がなく、変換の品質も自分でコントロールできます。</p>
+
+            <p>手順はシンプルです。</p>
+
+            <ol>
+                <li>ブログに掲載したい画像を用意する（JPEG、PNGなど）</li>
+                <li>WebP変換ツールを使って画像をWebP形式に変換する</li>
+                <li>変換後のWebPファイルをWordPressのメディアライブラリにアップロードする</li>
+                <li>記事内で通常どおり画像を挿入する</li>
+            </ol>
+
+            <p>WordPress 5.8以降では、WebP形式の画像がメディアライブラリで標準サポートされているため、特別な設定なしにそのままアップロードして使用できます。</p>
+
+            <div class="blog-cta">
+                <h3>WebP変換ツールを使ってみる</h3>
+                <p>100枚まで一括変換OK！完全無料・登録不要・サーバー送信なし</p>
+                <a href="/" class="blog-cta-btn">無料で変換する</a>
+            </div>
+
+            <h3>.htaccessを使ったWebP配信の設定</h3>
+
+            <p>より高度な方法として、.htaccessファイルを編集し、ブラウザがWebPに対応している場合のみWebP画像を配信するという設定があります。この方法では、同じディレクトリにJPEGとWebPの両方を配置しておき、サーバー側で自動的に切り替えを行います。</p>
+
+            <p>.htaccessに以下のようなルールを追加します。RewriteCondでブラウザのAcceptヘッダーを確認し、WebPに対応していればWebPファイルを返し、非対応であればJPEGやPNGを返す仕組みです。この方法はサーバーの設定に依存するため、利用しているレンタルサーバーがmod_rewriteに対応しているかを事前に確認してください。</p>
+
+            <p>なお、この設定を行う場合は必ず.htaccessファイルのバックアップを取ってから作業することを強くおすすめします。記述ミスがあるとサイト全体にアクセスできなくなる可能性があります。</p>
+
+            <h3>おすすめのアプローチ</h3>
+
+            <p>結局どの方法が最適かは、サイトの規模や技術レベルによって異なります。以下に目安をまとめます。</p>
+
+            <ul>
+                <li><strong>初心者・記事数が多い場合</strong> -- EWWW Image Optimizerなどのプラグインで一括変換するのが最も効率的です。既存画像の変換も自動で行えるため、移行の手間を最小限に抑えられます。</li>
+                <li><strong>プラグインを減らしたい・新規記事が中心の場合</strong> -- 当サイトの無料WebP変換ツールで画像を事前に変換してからアップロードする方法が最適です。ブラウザ上で完結するため、外部サーバーに画像を送る必要もなく安心です。</li>
+                <li><strong>技術に慣れている場合</strong> -- .htaccessによる自動切り替え設定を組み合わせることで、最も柔軟かつ高性能な画像配信環境を構築できます。</li>
+            </ul>
+
+            <h3>まとめ</h3>
+
+            <p>WordPressでWebPを導入することは、サイトの表示速度向上とSEO改善において非常に効果的な施策です。プラグインを使う方法も手動で変換する方法も、それぞれにメリットがあります。自分のサイトの運用方針に合った方法を選び、まずは新しくアップロードする画像からWebPに切り替えてみてはいかがでしょうか。</p>
+
+            <p>画像ファイルの軽量化は、ユーザー体験の向上だけでなく、サーバーの転送量削減にもつながり、運用コストの面でもプラスに働きます。できるところから少しずつ対応を進めていくことが大切です。</p>
+
+            <div class="blog-cta">
+                <h3>WebP変換ツールを使ってみる</h3>
+                <p>100枚まで一括変換OK！完全無料・登録不要・サーバー送信なし</p>
+                <a href="/" class="blog-cta-btn">無料で変換する</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 WebP変換ツール</p>
+            <nav class="footer-nav">
+                <a href="/">ツールに戻る</a>
+                <a href="/privacy.html">プライバシーポリシー</a>
+                <a href="/contact.html">お問い合わせ</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
