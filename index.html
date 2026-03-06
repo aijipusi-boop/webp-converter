@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JPEG・PNGをWebPに無料変換。WebPからJPEG・PNGへの変換も対応。ブラウザ内で処理するため画像がサーバーに送信されることはありません。安全・高速・無料の画像変換ツール。">
+    <meta name="keywords" content="WebP変換, 画像変換, JPEG WebP, PNG WebP, 画像圧縮, 無料, オンライン, ブラウザ">
+    <title>WebP変換ツール - 無料で安全な画像変換 | サーバー送信なし</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <span class="logo-icon">&#9881;</span>
+                WebP変換ツール
+            </h1>
+            <p class="header-tagline">無料・安全・高速な画像変換</p>
+        </div>
+    </header>
+
+    <!-- 広告エリア（上部） -->
+    <div class="ad-space ad-top">
+        <div class="container">
+            <div class="ad-placeholder">広告スペース</div>
+        </div>
+    </div>
+
+    <main class="container main-content">
+        <!-- 変換モード選択 -->
+        <section class="mode-section">
+            <div class="mode-tabs">
+                <button class="mode-tab active" data-mode="to-webp">
+                    JPEG/PNG → WebP
+                </button>
+                <button class="mode-tab" data-mode="from-webp">
+                    WebP → JPEG/PNG
+                </button>
+            </div>
+        </section>
+
+        <!-- プライバシーバッジ -->
+        <div class="privacy-badge">
+            <span class="privacy-icon">&#128274;</span>
+            画像はブラウザ内で処理されます。サーバーへの送信は一切ありません。
+        </div>
+
+        <!-- ドロップエリア -->
+        <section class="drop-section">
+            <div class="drop-area" id="dropArea">
+                <div class="drop-content">
+                    <div class="drop-icon">&#128444;</div>
+                    <p class="drop-text">ここに画像をドラッグ＆ドロップ</p>
+                    <p class="drop-sub">または</p>
+                    <label class="file-select-btn">
+                        ファイルを選択
+                        <input type="file" id="fileInput" multiple accept="image/jpeg,image/png,image/webp" hidden>
+                    </label>
+                    <p class="drop-hint">JPEG, PNG, WebP に対応 ・ 複数ファイル可</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 設定 -->
+        <section class="settings-section" id="settingsSection" style="display:none;">
+            <h2 class="section-title">変換設定</h2>
+            <div class="settings-grid">
+                <div class="setting-item">
+                    <label class="setting-label">
+                        画質: <span id="qualityValue">85</span>%
+                    </label>
+                    <input type="range" id="qualitySlider" min="1" max="100" value="85" class="quality-slider">
+                    <div class="quality-hints">
+                        <span>低画質・軽量</span>
+                        <span>高画質・重め</span>
+                    </div>
+                </div>
+                <div class="setting-item" id="outputFormatSetting" style="display:none;">
+                    <label class="setting-label">出力形式</label>
+                    <div class="format-options">
+                        <label class="format-option">
+                            <input type="radio" name="outputFormat" value="jpeg" checked>
+                            <span class="format-label">JPEG</span>
+                        </label>
+                        <label class="format-option">
+                            <input type="radio" name="outputFormat" value="png">
+                            <span class="format-label">PNG</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 結果エリア -->
+        <section class="results-section" id="resultsSection" style="display:none;">
+            <div class="results-header">
+                <h2 class="section-title">変換結果</h2>
+                <button class="download-all-btn" id="downloadAllBtn">
+                    &#11015; すべてダウンロード
+                </button>
+            </div>
+            <div class="results-list" id="resultsList"></div>
+        </section>
+
+        <!-- 広告エリア（中間） -->
+        <div class="ad-space ad-middle">
+            <div class="ad-placeholder">広告スペース</div>
+        </div>
+
+        <!-- 説明セクション（SEO用） -->
+        <section class="info-section">
+            <h2 class="info-title">WebP変換ツールについて</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-card-icon">&#9889;</div>
+                    <h3>高速変換</h3>
+                    <p>ブラウザ内で直接変換するため、アップロード待ち時間がありません。大量の画像も一括で高速に変換できます。</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon">&#128274;</div>
+                    <h3>安全・プライバシー</h3>
+                    <p>画像データはあなたのブラウザ内で処理されます。サーバーに送信されることは一切ないため、プライバシーが完全に守られます。</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon">&#128176;</div>
+                    <h3>完全無料</h3>
+                    <p>登録不要・制限なし・完全無料でご利用いただけます。何枚でも好きなだけ変換できます。</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon">&#128260;</div>
+                    <h3>双方向変換</h3>
+                    <p>JPEG/PNGからWebPへの変換はもちろん、WebPからJPEG/PNGへの逆変換にも対応しています。</p>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h2 class="info-title">よくある質問</h2>
+                <details class="faq-item">
+                    <summary>WebPとは何ですか？</summary>
+                    <p>WebPはGoogleが開発した画像フォーマットです。JPEGやPNGと比べてファイルサイズが小さく、Webサイトの表示速度を改善できます。現在、主要なブラウザすべてでサポートされています。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>なぜWebPに変換するべきですか？</summary>
+                    <p>WebPに変換することで画像のファイルサイズを大幅に削減できます。Webサイトの表示速度が向上し、SEO対策にも効果的です。Googleも公式にWebPの使用を推奨しています。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>画像の品質は劣化しますか？</summary>
+                    <p>画質スライダーで品質を調整できます。85%以上の設定であれば、見た目の違いはほとんどわかりません。用途に応じて最適な画質を選択してください。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>本当に安全ですか？</summary>
+                    <p>はい。このツールはブラウザのCanvas APIを使用してローカルで画像を変換します。画像データがインターネットを通じて送信されることは一切ありません。ネットワーク接続がなくても動作します。</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- 広告エリア（下部） -->
+    <div class="ad-space ad-bottom">
+        <div class="container">
+            <div class="ad-placeholder">広告スペース</div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 WebP変換ツール. 画像はすべてブラウザ内で処理されます。</p>
+            <p class="footer-disclaimer">本ツールは現状有姿（as-is）で提供されます。利用により生じた損害について一切の責任を負いません。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
