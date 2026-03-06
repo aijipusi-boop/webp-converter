@@ -72,21 +72,22 @@ fileInput.addEventListener('change', () => {
 
 // === ファイル処理 ===
 async function processFiles(files) {
-    settingsSection.style.display = 'block';
-    resultsSection.style.display = 'block';
-
-    // 変換中の表示
-    resultsList.innerHTML = `
-        <div class="converting-indicator">
+    // ドロップエリアを変換中の状態に変化させる
+    dropArea.classList.add('processing');
+    dropArea.querySelector('.drop-content').innerHTML = `
+        <div class="drop-processing">
             <div class="spinner"></div>
-            <p>変換中...</p>
+            <p class="drop-processing-text">${files.length}件の画像を変換中...</p>
         </div>
     `;
+
+    settingsSection.style.display = 'block';
+    resultsSection.style.display = 'block';
+    resultsList.innerHTML = '';
 
     convertedFiles = [];
     const quality = qualitySlider.value / 100;
 
-    // 少し遅延を入れてUIを更新
     await new Promise(r => setTimeout(r, 50));
 
     const results = [];
@@ -105,6 +106,32 @@ async function processFiles(files) {
     }
 
     renderResults(results);
+
+    // ドロップエリアを完了状態にする
+    dropArea.classList.remove('processing');
+    dropArea.classList.add('done');
+    dropArea.querySelector('.drop-content').innerHTML = `
+        <div class="drop-done">
+            <div class="drop-done-icon">&#10003;</div>
+            <p class="drop-done-text">${convertedFiles.length}件の変換が完了しました</p>
+            <p class="drop-done-sub">追加の画像をドロップ、または</p>
+            <label class="file-select-btn">
+                ファイルを選択
+                <input type="file" id="fileInput2" multiple accept="${fileInput.accept}" hidden>
+            </label>
+        </div>
+    `;
+    // 新しいファイル入力にもイベントを設定
+    document.getElementById('fileInput2').addEventListener('change', function() {
+        const newFiles = Array.from(this.files);
+        if (newFiles.length > 0) {
+            resetDropArea();
+            processFiles(newFiles);
+        }
+    });
+
+    // 結果まで自動スクロール
+    resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 // === 画像変換 ===
@@ -258,6 +285,26 @@ function clearResults() {
     convertedFiles = [];
     resultsList.innerHTML = '';
     resultsSection.style.display = 'none';
+}
+
+// === ドロップエリアをリセット ===
+function resetDropArea() {
+    dropArea.classList.remove('processing', 'done');
+    dropArea.querySelector('.drop-content').innerHTML = `
+        <div class="drop-icon">&#128444;</div>
+        <p class="drop-text">ここに画像をドラッグ＆ドロップ</p>
+        <p class="drop-sub">または</p>
+        <label class="file-select-btn">
+            ファイルを選択
+            <input type="file" id="fileInput" multiple accept="${fileInput.accept}" hidden>
+        </label>
+        <p class="drop-hint">JPEG, PNG, WebP に対応 ・ 複数ファイル可</p>
+    `;
+    document.getElementById('fileInput').addEventListener('change', function() {
+        const files = Array.from(this.files);
+        if (files.length > 0) processFiles(files);
+        this.value = '';
+    });
 }
 
 // === HTMLエスケープ ===

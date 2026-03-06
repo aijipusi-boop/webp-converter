@@ -193,6 +193,59 @@ body {
     color: #aaa;
 }
 
+/* === ドロップエリア 変換中状態 === */
+.drop-area.processing {
+    border-color: #667eea;
+    background: #f0f3ff;
+    padding: 30px;
+}
+
+.drop-processing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.drop-processing-text {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #667eea;
+}
+
+/* === ドロップエリア 完了状態 === */
+.drop-area.done {
+    border-color: #4caf50;
+    border-style: solid;
+    background: #e8f5e9;
+    padding: 30px;
+}
+
+.drop-done {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.drop-done-icon {
+    font-size: 3rem;
+    color: #4caf50;
+    line-height: 1;
+}
+
+.drop-done-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2e7d32;
+}
+
+.drop-done-sub {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 4px;
+}
+
 /* === 設定セクション === */
 .settings-section {
     background: #fff;
