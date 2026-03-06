@@ -112,6 +112,35 @@ body {
     color: #333;
 }
 
+/* === 特徴バナー === */
+.feature-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-bottom: 16px;
+    color: #fff;
+    flex-wrap: wrap;
+}
+
+.feature-number {
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.feature-text {
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.feature-text strong {
+    color: #ffd54f;
+}
+
 /* === プライバシーバッジ === */
 .privacy-badge {
     display: flex;
